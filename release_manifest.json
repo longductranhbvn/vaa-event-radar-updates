@@ -1,0 +1,6 @@
+{
+  "version": "3.0.1",
+  "asset_url": "https://github.com/longductranhbvn/vaa-event-radar-updates/releases/download/v3.0.1/VAA_Radar_Code_3.0.1.zip",
+  "sha256": "18523be37471e8ceb3091e41727b39f4c1db75fd3358b4a0dbe72431eaa695b6",
+  "notes": "Code-only update. Keeps local secrets, configuration and database unchanged."
+}
